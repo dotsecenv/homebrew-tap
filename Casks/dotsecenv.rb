@@ -6,25 +6,25 @@ cask "dotsecenv" do
   artifact "plugin/_dotsecenv_core.sh", target: "#{HOMEBREW_PREFIX}/share/dotsecenv/plugin/_dotsecenv_core.sh"
   artifact "plugin/conf.d/dotsecenv.fish", target: "#{HOMEBREW_PREFIX}/share/dotsecenv/plugin/conf.d/dotsecenv.fish"
 
-  version "0.15.0"
+  version "0.15.1"
 
   on_macos do
     on_arm do
-      sha256 "4d976f973a79ca96771ed6fdb51a62a6e892be6103dbe1537181b5153f2a3155"
+      sha256 "b8e147f5e36842377911544391a232cf64b241c354749832649400cdf7cf383f"
       url "https://github.com/dotsecenv/dotsecenv/releases/download/v#{version}/dotsecenv_#{version}_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e0c7a12c79027f8a89737366c25875c93ea0be5cfaf898cf11108e7b69a6109d"
+      sha256 "013af7365033c7414939d9d0baa89a19a26c4fa2e3499917ac4c9d47328dd349"
       url "https://github.com/dotsecenv/dotsecenv/releases/download/v#{version}/dotsecenv_#{version}_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "9c46f7e0c5e0fd4b53faad4c5f4199d9e095f494341dd8c8604612028b45a373"
+      sha256 "e2957f5dd2315745ba84545fade545f908ccd0345f3c026121fb87cd1f19526c"
       url "https://github.com/dotsecenv/dotsecenv/releases/download/v#{version}/dotsecenv_#{version}_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "41d1cb4a8975ad7fcf3fd734d53b36c11b6fa84a61e17add4cbd6833ce396545"
+      sha256 "d3f36ad5b8e52b6dd5d512cc95de792201834182f6d5672c0c3e17a02a22bbb5"
       url "https://github.com/dotsecenv/dotsecenv/releases/download/v#{version}/dotsecenv_#{version}_Linux_x86_64.tar.gz"
     end
   end
