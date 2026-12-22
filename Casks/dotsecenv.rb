@@ -10,11 +10,11 @@ cask "dotsecenv" do
 
   on_macos do
     on_arm do
-      sha256 "053fcef3de98c44e69bd08e679b795fcccc99a4e997cd1addd26c9f5da61b34c"
+      sha256 "4d976f973a79ca96771ed6fdb51a62a6e892be6103dbe1537181b5153f2a3155"
       url "https://github.com/dotsecenv/dotsecenv/releases/download/v#{version}/dotsecenv_#{version}_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "80fa1882f1994f366110f28f7f850d67a47975135691f3e7fd721418d26a8a3c"
+      sha256 "e0c7a12c79027f8a89737366c25875c93ea0be5cfaf898cf11108e7b69a6109d"
       url "https://github.com/dotsecenv/dotsecenv/releases/download/v#{version}/dotsecenv_#{version}_Darwin_x86_64.tar.gz"
     end
   end
